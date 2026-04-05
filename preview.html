@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top High-Paying Career Options After 12th PCM | Career Lead Services</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --secondary: #1d4ed8;
+      --accent: #facc15;
+      --success: #25d366;
+      --light: #f8fbff;
+      --white: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #dbeafe;
+      --shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+      --radius: 22px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #eff6ff, #f8fbff);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1240px;
+      margin: auto;
+      padding: 30px 0 70px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
+      color: var(--white);
+      border-radius: 28px;
+      padding: 60px 28px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      animation: fadeUp 1s ease;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      z-index: 0;
+    }
+
+    .hero::before {
+      width: 260px;
+      height: 260px;
+      top: -80px;
+      right: -80px;
+    }
+
+    .hero::after {
+      width: 180px;
+      height: 180px;
+      bottom: -60px;
+      left: -50px;
+    }
+
+    .tag {
+      position: relative;
+      z-index: 1;
+      display: inline-block;
+      background: rgba(250, 204, 21, 0.15);
+      color: #fde68a;
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      position: relative;
+      z-index: 1;
+      font-size: 42px;
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      position: relative;
+      z-index: 1;
+      max-width: 860px;
+      margin: 0 auto 26px;
+      font-size: 18px;
+      color: #e5e7eb;
+    }
+
+    .hero-buttons {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 24px;
+      border-radius: 14px;
+      font-size: 16px;
+      font-weight: 700;
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #111827;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      background: #eab308;
+    }
+
+    .btn-secondary {
+      background: var(--success);
+      color: var(--white);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-3px);
+      background: #1ebe5d;
+    }
+
+    .btn-outline {
+      background: rgba(255,255,255,0.12);
+      color: var(--white);
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .btn-outline:hover {
+      transform: translateY(-3px);
+      background: rgba(255,255,255,0.2);
+    }
+
+    .section-heading {
+      text-align: center;
+      margin: 48px 0 26px;
+    }
+
+    .section-heading h2 {
+      font-size: 34px;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .career-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+    }
+
+    .career-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      border: 1px solid #e5eefc;
+      transition: all 0.35s ease;
+      animation: fadeUp 0.8s ease;
+    }
+
+    .career-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .career-card h3 {
+      font-size: 24px;
+      color: var(--primary);
+      margin-bottom: 14px;
+    }
+
+    .mini-title {
+      color: var(--secondary);
+      font-size: 15px;
+      font-weight: 700;
+      margin: 14px 0 7px;
+    }
+
+    .career-card p {
+      color: #374151;
+      font-size: 15px;
+    }
+
+    .career-card ul {
+      padding-left: 18px;
+      margin-top: 6px;
+    }
+
+    .career-card li {
+      margin-bottom: 6px;
+      color: #374151;
+      font-size: 15px;
+    }
+
+    .info-box {
+      background: #eff6ff;
+      border-left: 4px solid var(--secondary);
+      border-radius: 12px;
+      padding: 11px 12px;
+      margin-top: 10px;
+      font-size: 15px;
+    }
+
+    .final-box,
+    .help-box,
+    .about-section {
+      margin-top: 38px;
+      border-radius: 26px;
+      box-shadow: var(--shadow);
+      animation: fadeUp 1s ease;
+    }
+
+    .final-box {
+      background: linear-gradient(135deg, #111827, #1f2937);
+      color: var(--white);
+      padding: 32px 26px;
+    }
+
+    .final-box h2 {
+      color: var(--accent);
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .final-box p,
+    .final-box li {
+      color: #f3f4f6;
+      font-size: 17px;
+    }
+
+    .final-box ul {
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    .help-box {
+      background: linear-gradient(135deg, #1d4ed8, #0f172a);
+      color: var(--white);
+      padding: 36px 26px;
+      text-align: center;
+    }
+
+    .help-box h2 {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .help-box p {
+      max-width: 780px;
+      margin: 0 auto 22px;
+      color: #dbeafe;
+      font-size: 17px;
+    }
+
+    .help-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .about-section {
+      background: var(--white);
+      padding: 32px 26px;
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+
+    .about-photo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 5px solid #dbeafe;
+      box-shadow: 0 12px 26px rgba(29, 78, 216, 0.16);
+      margin: auto;
+      background: #dbeafe;
+    }
+
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-content h2 {
+      font-size: 31px;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .about-content p {
+      color: #4b5563;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .about-buttons {
+      margin-top: 18px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-blue {
+      background: var(--secondary);
+      color: var(--white);
+    }
+
+    .btn-blue:hover {
+      transform: translateY(-3px);
+      background: #1e40af;
+    }
+
+    .btn-light {
+      background: #eff6ff;
+      color: var(--secondary);
+    }
+
+    .btn-light:hover {
+      transform: translateY(-3px);
+      background: #dbeafe;
+    }
+
+    .popup-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 9999;
+    }
+
+    .popup-card {
+      width: 100%;
+      max-width: 560px;
+      background: var(--white);
+      border-radius: 24px;
+      padding: 30px 24px;
+      position: relative;
+      box-shadow: 0 28px 60px rgba(0,0,0,0.24);
+      animation: popupShow 0.35s ease;
+    }
+
+    .close-popup {
+      position: absolute;
+      right: 16px;
+      top: 12px;
+      font-size: 28px;
+      color: #6b7280;
+      cursor: pointer;
+    }
+
+    .popup-card h3 {
+      font-size: 28px;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .popup-card p {
+      color: #4b5563;
+      font-size: 16px;
+      margin-bottom: 16px;
+    }
+
+    .popup-card ul {
+      padding-left: 18px;
+      margin-bottom: 22px;
+    }
+
+    .popup-card li {
+      margin-bottom: 8px;
+      color: #374151;
+    }
+
+    .popup-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .popup-actions a {
+      flex: 1;
+      min-width: 190px;
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--success);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+      z-index: 999;
+      animation: pulse 2s infinite;
+    }
+
+    .floating-whatsapp:hover {
+      background: #1ebe5d;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes popupShow {
+      from {
+        opacity: 0;
+        transform: scale(0.92);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45);
+      }
+      70% {
+        box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+
+    @media (max-width: 900px) {
+      .about-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .about-buttons {
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        width: 94%;
+        padding-top: 20px;
+      }
+
+      .hero {
+        padding: 44px 18px;
+      }
+
+      .hero h1 {
+        font-size: 30px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .section-heading h2,
+      .help-box h2,
+      .final-box h2,
+      .about-content h2 {
+        font-size: 25px;
+      }
+
+      .career-card h3 {
+        font-size: 21px;
+      }
+
+      .popup-card h3 {
+        font-size: 24px;
+      }
+
+      .about-photo {
+        width: 150px;
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <section class="hero">
+      <div class="tag">Career Lead Services | Empowering Futures</div>
+      <h1>Get Expert Guidance to Choose the Right College with 100% Placement Support</h1>
+      <p>
+        Agar tum 12th PCM ke baad ek strong, future-ready aur high-paying career choose karna chahte ho,
+        to ye page tumhari help karega. Sirf salary mat dekho — interest, budget aur lifestyle bhi samjho.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="btn btn-primary" onclick="openPopup()">Get Personalized Guidance</button>
+        <a class="btn btn-secondary" href="https://wa.me/919798686973?text=Hello%20I%20need%20career%20guidance%20after%2012th%20PCM" target="_blank">WhatsApp Now</a>
+        <a class="btn btn-outline" href="https://forms.gle/your-form-link" target="_blank">Student Inquiry Form</a>
+      </div>
+    </section>
+
+    <div class="section-heading">
+      <h2>Explore Top Career Paths</h2>
+      <p>
+        Har career high-paying ho sakta hai, lekin sahi career wahi hota hai jo tumhare interest aur future goals se match kare.
+      </p>
+    </div>
+
+    <section class="career-grid">
+
+      <div class="career-card">
+        <h3>✈️ 1. Commercial Pilot</h3>
+        <div class="mini-title">🎯 Career Overview</div>
+        <p>Commercial pilot ek premium career hai jahan tum aircraft fly karte ho aur airlines ke liye kaam karte ho.</p>
+
+        <div class="mini-title">🛣️ Complete Roadmap</div>
+        <ul>
+          <li>12th PCM (Physics + Maths mandatory)</li>
+          <li>DGCA Class 2 Medical → Class 1 Medical</li>
+          <li>Flying School join karo</li>
+          <li>SPL (Student Pilot License)</li>
+          <li>PPL (Private Pilot License)</li>
+          <li>CPL (Commercial Pilot License)</li>
+        </ul>
+
+        <div class="mini-title">🎓 Top Institutes</div>
+        <ul>
+          <li>Indira Gandhi Institute of Aeronautics</li>
+          <li>CAE Oxford Aviation Academy</li>
+        </ul>
+
+        <div class="info-box"><strong>💰 Fees:</strong> ₹30 – ₹70 lakh</div>
+        <div class="info-box"><strong>💸 Salary:</strong> ₹15 LPA – ₹50 LPA</div>
+        <div class="info-box"><strong>⚠️ Reality:</strong> Bahut expensive hai, medical clearance mandatory hota hai.</div>
+      </div>
+
+      <div class="career-card">
+        <h3>💻 2. Computer Science / AI / Data Science</h3>
+        <div class="mini-title">🎯 Career Overview</div>
+        <p>Ye fast-growing aur future-proof field hai. Tech har industry ka backbone ban chuka hai.</p>
+
+        <div class="mini-title">🛣️ Complete Roadmap</div>
+        <ul>
+          <li>12th PCM (Maths mandatory)</li>
+          <li>JEE / CUET / Direct Admission</li>
+          <li>B.Tech / B.Sc Data Science</li>
+          <li>Python, Java, projects, internships</li>
+        </ul>
+
+        <div class="mini-title">🎓 Top Colleges</div>
+        <ul>
+          <li>IITs</li>
+          <li>NITs</li>
+          <li>IIIT Hyderabad</li>
+        </ul>
+
+        <div class="info-box"><strong>💰 Fees:</strong> ₹20K – ₹4L/year</div>
+        <div class="info-box"><strong>💸 Salary:</strong> ₹6 LPA – ₹20+ LPA</div>
+        <div class="info-box"><strong>⚠️ Reality:</strong> Degree se zyada skills aur projects matter karte hain.</div>
+      </div>
+
+      <div class="career-card">
+        <h3>🏗️ 3. Architecture</h3>
+        <div class="mini-title">🎯 Career Overview</div>
+        <p>Architecture ek creative aur technical field hai jahan tum buildings aur spaces design karte ho.</p>
+
+        <div class="mini-title">🛣️ Complete Roadmap</div>
+        <ul>
+          <li>12th PCM (Maths compulsory)</li>
+          <li>NATA / JEE Paper 2</li>
+          <li>B.Arch (5 years)</li>
+          <li>Internship + portfolio build</li>
+        </ul>
+
+        <div class="mini-title">🎓 Top Colleges</div>
+        <ul>
+          <li>School of Planning and Architecture Delhi</li>
+          <li>CEPT University</li>
+        </ul>
+
+        <div class="info-box"><strong>💰 Fees:</strong> ₹1 – ₹5 lakh/year</div>
+        <div class="info-box"><strong>💸 Salary:</strong> ₹5 – ₹15+ LPA</div>
+        <div class="info-box"><strong>⚠️ Reality:</strong> Start me growth slow ho sakti hai, portfolio bahut important hota hai.</div>
+      </div>
+
+      <div class="career-card">
+        <h3>🛫 4. Air Traffic Controller (ATC)</h3>
+        <div class="mini-title">🎯 Career Overview</div>
+        <p>ATC ka kaam aircraft ko safely guide karna hota hai. Ye high-responsibility aur respected career hai.</p>
+
+        <div class="mini-title">🛣️ Complete Roadmap</div>
+        <ul>
+          <li>Graduation (B.Sc Physics/Maths or B.Tech)</li>
+          <li>Apply through Airports Authority of India</li>
+          <li>Written exam + training</li>
+        </ul>
+
+        <div class="info-box"><strong>💰 Fees:</strong> ₹20K – ₹2L/year</div>
+        <div class="info-box"><strong>💸 Salary:</strong> ₹5 – ₹15+ LPA</div>
+        <div class="info-box"><strong>⚠️ Reality:</strong> Ye high-pressure job hai. Focus aur discipline strong hona chahiye.</div>
+      </div>
+
+      <div class="career-card">
+        <h3>🚢 5. Merchant Navy Officer</h3>
+        <div class="mini-title">🎯 Career Overview</div>
+        <p>Merchant Navy me tum ships par kaam karte ho aur international level par earning kar sakte ho.</p>
+
+        <div class="mini-title">🛣️ Complete Roadmap</div>
+        <ul>
+          <li>12th PCM</li>
+          <li>IMU CET</li>
+          <li>Maritime course</li>
+          <li>Onboard training</li>
+        </ul>
+
+        <div class="mini-title">🎓 Top Colleges</div>
+        <ul>
+          <li>Indian Maritime University</li>
+          <li>Tolani Maritime Institute</li>
+        </ul>
+
+        <div class="info-box"><strong>💰 Fees:</strong> ₹2 – ₹8 lakh/year</div>
+        <div class="info-box"><strong>💸 Salary:</strong> ₹8 – ₹20+ LPA</div>
+        <div class="info-box"><strong>⚠️ Reality:</strong> Tough lifestyle hota hai aur ghar se door rehna pad sakta hai.</div>
+      </div>
+
+    </section>
+
+    <section class="final-box">
+      <h2>🎯 Final Understanding</h2>
+      <p>Sab career high-paying ho sakte hain, lekin har career sabke liye sahi nahi hota.</p>
+      <p>Career choose karte waqt ye 3 points sabse important hain:</p>
+      <ul>
+        <li>✔ Interest</li>
+        <li>✔ Budget</li>
+        <li>✔ Lifestyle</li>
+      </ul>
+    </section>
+
+    <section class="help-box">
+      <h2>Need Help Choosing the Right Career?</h2>
+      <p>
+        Agar tum confused ho ki kaunsa career, kaunsa college ya kaunsa course tumhare liye best rahega,
+        to personalized guidance ke liye direct connect karo.
+      </p>
+      <div class="help-buttons">
+        <button class="btn btn-primary" onclick="openPopup()">Get Career Guidance</button>
+        <a class="btn btn-secondary" href="https://wa.me/919798686973?text=Hello%20I%20want%20help%20choosing%20the%20right%20career" target="_blank">Chat on WhatsApp</a>
+        <a class="btn btn-outline" href="https://forms.gle/your-form-link" target="_blank">Fill Inquiry Form</a>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <div class="about-photo">
+        <img src="your-photo.jpg" alt="Chitranjan Kumar">
+      </div>
+
+      <div class="about-content">
+        <h2>About Chitranjan</h2>
+        <p>
+          Hi, I’m Chitranjan. I help students choose the right college, course, and career direction
+          based on their interest, budget, and future goals.
+        </p>
+        <p>
+          Mera focus sirf admission tak limited nahi hai. Main students ko clear direction, smart decision-making,
+          aur better future planning me help karta hoon.
+        </p>
+
+        <div class="about-buttons">
+          <a class="btn btn-blue" href="https://wa.me/919798686973?text=Hello%20Chitranjan%2C%20I%20need%20career%20guidance" target="_blank">Connect with Chitranjan</a>
+          <a class="btn btn-light" href="https://instagram.com/your-instagram-id" target="_blank">Instagram</a>
+          <a class="btn btn-light" href="https://forms.gle/your-form-link" target="_blank">Student Inquiry Form</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="popup-overlay" id="popupOverlay">
+    <div class="popup-card">
+      <span class="close-popup" onclick="closePopup()">&times;</span>
+      <h3>Need Help Choosing the Right Career?</h3>
+      <p>
+        Get personalized support for career selection, college guidance, course choice, scholarship support, and admission planning.
+      </p>
+      <ul>
+        <li>Best career option according to your interest</li>
+        <li>Right college and course guidance</li>
+        <li>Admission process support</li>
+        <li>Scholarship and budget planning help</li>
+        <li>Personalized counseling support</li>
+      </ul>
+
+      <div class="popup-actions">
+        <a class="btn btn-secondary" href="https://wa.me/919798686973?text=Hello%20I%20need%20personalized%20career%20guidance" target="_blank">Connect on WhatsApp</a>
+        <a class="btn btn-light" href="https://forms.gle/your-form-link" target="_blank">Open Inquiry Form</a>
+      </div>
+    </div>
+  </div>
+
+  <a class="floating-whatsapp" href="https://wa.me/919798686973?text=Hello%20I%20need%20career%20guidance" target="_blank" title="Chat on WhatsApp">
+    ☎
+  </a>
+
+  <script>
+    function openPopup() {
+      document.getElementById("popupOverlay").style.display = "flex";
+    }
+
+    function closePopup() {
+      document.getElementById("popupOverlay").style.display = "none";
+    }
+
+    window.addEventListener("click", function (e) {
+      const popup = document.getElementById("popupOverlay");
+      if (e.target === popup) {
+        popup.style.display = "none";
+      }
+    });
+
+    setTimeout(function () {
+      document.getElementById("popupOverlay").style.display = "flex";
+    }, 5000);
+  </script>
+
+</body>
+</html>
